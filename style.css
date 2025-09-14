@@ -1,0 +1,83 @@
+/* Reset */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 10%; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo { font-size: 1.2rem; font-weight: bold; color: #1e3d8f; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a {
+  text-decoration: none; color: #333; font-weight: bold; transition: 0.3s;
+}
+.nav-links a:hover, .active { color: #ff4d4d; }
+
+/* Hero Section */
+.hero {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 60px 10%; flex-wrap: wrap;
+}
+.hero-text { max-width: 50%; min-width: 280px; }
+.hero-text .small-text { color: #ff4d4d; font-size: 14px; margin-bottom: 10px; }
+.hero-text h1 { font-size: 2.5rem; margin-bottom: 15px; }
+.hero-text span { color: #1e3d8f; }
+.hero-text .desc { margin-bottom: 20px; color: #666; }
+.hero-img img { width: 350px; border-radius: 10px; }
+
+/* Buttons */
+.btn {
+  display: inline-block; padding: 10px 20px; margin-right: 10px;
+  background: #ff4d4d; color: #fff; text-decoration: none; border-radius: 5px;
+  transition: 0.3s;
+}
+.btn:hover { background: #e63e3e; }
+.btn.outline {
+  background: transparent; color: #ff4d4d; border: 2px solid #ff4d4d;
+}
+.btn.outline:hover { background: #ff4d4d; color: #fff; }
+
+/* About & Services */
+.about, .services, .portfolio, .contact {
+  padding: 60px 10%; text-align: center;
+}
+h2 { font-size: 2rem; margin-bottom: 20px; }
+.service-grid, .portfolio-grid {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+.service-card, .portfolio-card {
+  padding: 40px; background: #fff; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.service-card:hover, .portfolio-card:hover { transform: translateY(-5px); }
+
+/* Contact Form */
+form {
+  display: flex; flex-direction: column; gap: 15px; max-width: 400px;
+  margin: 0 auto;
+}
+input, textarea {
+  padding: 10px; border: 1px solid #ccc; border-radius: 5px;
+}
+button { cursor: pointer; }
+
+/* Page Transition Animations */
+.page-transition {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.page-transition.active {
+  opacity: 1;
+  transform: translateY(0);
+}
